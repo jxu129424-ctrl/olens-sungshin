@@ -1,0 +1,32 @@
+User-agent: *
+Allow: /
+
+# AI 검색·크롤러 명시 허용 (구글·ChatGPT·퍼플렉시티·제미나이 등)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://jxu129424-ctrl.github.io/olens-sungshin/sitemap.xml
