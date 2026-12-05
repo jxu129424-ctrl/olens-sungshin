@@ -14,12 +14,18 @@
 <meta property="og:title" content="오렌즈 성신여대점 | 성신여대입구역 콘택트렌즈 · 컬러·난시(토릭) 렌즈">
 <meta property="og:description" content="성신여대입구역 1번 출구 도보 2분, 헤어더뷰 맞은편 1층. 컬러·투명·난시용(토릭) 콘택트렌즈를 도수·직경·소재 상담과 함께. 매일 11:00–22:00 · 02-926-2323. 中文 · English available.">
 <meta property="og:url" content="https://jxu129424-ctrl.github.io/olens-sungshin/">
+<meta property="og:image" content="https://jxu129424-ctrl.github.io/olens-sungshin/images/store-counter.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="오렌즈 성신여대점 카운터">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="오렌즈 성신여대점 | 성신여대입구역 콘택트렌즈 · 컬러·난시(토릭) 렌즈">
 <meta name="twitter:description" content="성신여대입구역 1번 출구 도보 2분, 헤어더뷰 맞은편 1층. 컬러·투명·난시용(토릭) 콘택트렌즈를 도수·직경·소재 상담과 함께. 매일 11:00–22:00 · 02-926-2323. 中文 · English available.">
+<meta name="twitter:image" content="https://jxu129424-ctrl.github.io/olens-sungshin/images/store-counter.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,6 +43,12 @@
       ],
       "description": "성신여대입구역 1번 출구 도보 2분, 헤어더뷰 맞은편 1층에 있는 콘택트렌즈 매장입니다. 컬러렌즈·투명렌즈·원데이·한달용·난시용(토릭) 렌즈를 도수·직경·소재 상담과 함께 안내하며, 한국어·중국어(간체)·영어·기초 몽골어로 응대합니다.",
       "url": "https://jxu129424-ctrl.github.io/olens-sungshin/",
+      "image": [
+        "https://jxu129424-ctrl.github.io/olens-sungshin/images/store-counter.jpg",
+        "https://jxu129424-ctrl.github.io/olens-sungshin/images/store-interior.jpg",
+        "https://jxu129424-ctrl.github.io/olens-sungshin/images/store-display.jpg",
+        "https://jxu129424-ctrl.github.io/olens-sungshin/images/store-exam.jpg"
+      ],
       "telephone": "+82-2-926-2323",
       "currenciesAccepted": "KRW",
       "paymentAccepted": "현금, 신용카드, 간편결제",
@@ -418,6 +430,15 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
   border:1px solid var(--line);padding:7px 13px;border-radius:999px}
 .panel-note{margin:0;font-size:14.2px;color:var(--muted)}
 
+/* gallery */
+.gallery{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media (min-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.shot{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow)}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#f4ece1}
+.shot figcaption{padding:13px 18px 15px;border-top:1px solid var(--line)}
+.shot figcaption strong{display:block;font-size:14.8px;font-weight:700;letter-spacing:-.01em}
+.shot figcaption span{display:block;margin-top:4px;font-size:13.6px;line-height:1.52;color:var(--muted)}
 .visit-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
   padding:clamp(22px,3.2vw,30px);box-shadow:var(--shadow)}
 .addr{margin:0 0 4px;font-size:clamp(17px,2.2vw,20px);font-weight:800;letter-spacing:-.02em}
@@ -545,6 +566,7 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
   </div>
   <nav class="wrap quick-nav" aria-label="페이지 내 이동">
     <a href="#ko-store">매장 정보</a>
+    <a href="#ko-photos">매장 사진</a>
     <a href="#ko-items">취급 품목</a>
     <a href="#ko-visit">오시는 길</a>
     <a href="#ko-faq">자주 묻는 질문</a>
@@ -557,6 +579,29 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
         <li class="info"><span class="num">02</span><h3>영업시간</h3><p>매일 11:00 – 22:00.<br>설·추석 당일은 쉽니다. 방문 전 전화로 확인하셔도 됩니다.</p></li>
         <li class="info"><span class="num">03</span><h3>연락</h3><p>02-926-2323.<br>카카오채널로 재고와 방문 시간을 미리 확인할 수 있습니다.</p></li>
       </ul>
+    </div>
+  </section>
+  <section class="section" id="ko-photos">
+    <div class="wrap">
+      <div class="section-head"><p class="kicker">Gallery</p><h2>매장 사진</h2><p class="sub">카운터와 진열벽, 검안실까지. 방문 전에 매장 안을 미리 보세요.</p></div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="images/store-counter.jpg" width="1200" height="900" loading="eager" decoding="async" alt="OLENS 로고가 있는 검정 곡선 카운터와 뒤쪽 렌즈 진열장.">
+          <figcaption><strong>카운터</strong><span>상담과 결제가 이루어지는 곡선 카운터입니다. 뒤쪽으로 도수별 렌즈가 진열되어 있습니다.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/store-interior.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="매장 안. 왼쪽 진열벽과 가운데 곡선 카운터, 안쪽 검안실 입구가 보입니다.">
+          <figcaption><strong>매장 안</strong><span>왼쪽 진열벽과 가운데 곡선 카운터, 안쪽 검안실 입구가 보입니다.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/store-display.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="카운터 너머 렌즈 진열벽. 렌즈 박스가 도수별로 정리되어 있습니다.">
+          <figcaption><strong>진열벽</strong><span>카운터 너머 진열벽입니다. 렌즈 박스가 도수별로 정리되어 있고, 앞쪽 유리 진열대에 제품이 놓여 있습니다.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/store-exam.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="검안실의 자동굴절검사기와 검안 모니터.">
+          <figcaption><strong>검안실</strong><span>검안실의 자동굴절검사기입니다. 도수를 확인하고 상담할 때 이곳에서 진행합니다.</span></figcaption>
+        </figure>
+      </div>
     </div>
   </section>
   <section class="section" id="ko-items">
@@ -666,6 +711,7 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
   </div>
   <nav class="wrap quick-nav" aria-label="页面内导航">
     <a href="#zh-store">店铺信息</a>
+    <a href="#zh-photos">店铺照片</a>
     <a href="#zh-items">商品</a>
     <a href="#zh-visit">位置交通</a>
     <a href="#zh-faq">常见问题</a>
@@ -678,6 +724,29 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
         <li class="info"><span class="num">02</span><h3>营业时间</h3><p>每天 11:00 – 22:00。<br>春节、中秋当天休息。到店前也可以先打电话确认。</p></li>
         <li class="info"><span class="num">03</span><h3>联系方式</h3><p>02-926-2323。<br>可通过KakaoTalk频道提前确认库存与到店时间。</p></li>
       </ul>
+    </div>
+  </section>
+  <section class="section" id="zh-photos">
+    <div class="wrap">
+      <div class="section-head"><p class="kicker">Gallery</p><h2>店铺照片</h2><p class="sub">从柜台到验光室，到店前先看看店内的样子。</p></div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="images/store-counter.jpg" width="1200" height="900" loading="eager" decoding="async" alt="带有 OLENS 标志的黑色弧形柜台，后方是按度数陈列的镜片。">
+          <figcaption><strong>柜台</strong><span>用于咨询和结账的弧形柜台，后方按度数陈列镜片。</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/store-interior.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="店内。左侧陈列墙、中间的弧形柜台，以及里侧的验光室入口。">
+          <figcaption><strong>店内</strong><span>左侧陈列墙与中间的弧形柜台，里侧是验光室入口。</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/store-display.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="柜台后面的镜片陈列墙，镜片包装按度数整齐摆放。">
+          <figcaption><strong>陈列墙</strong><span>柜台后面的陈列墙，镜片包装按度数摆放整齐，前方玻璃展台上陈列着商品。</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/store-exam.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="验光室里的自动验光仪和验光屏幕。">
+          <figcaption><strong>验光室</strong><span>验光室里的自动验光仪，在这里确认度数并进行咨询。</span></figcaption>
+        </figure>
+      </div>
     </div>
   </section>
   <section class="section" id="zh-items">
@@ -787,6 +856,7 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
   </div>
   <nav class="wrap quick-nav" aria-label="On this page">
     <a href="#en-store">Store info</a>
+    <a href="#en-photos">Store photos</a>
     <a href="#en-items">What we carry</a>
     <a href="#en-visit">Getting here</a>
     <a href="#en-faq">FAQ</a>
@@ -799,6 +869,29 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
         <li class="info"><span class="num">02</span><h3>Hours</h3><p>Daily 11:00 – 22:00.<br>Closed on Lunar New Year&#x27;s Day and Chuseok Day. You can also call ahead to confirm.</p></li>
         <li class="info"><span class="num">03</span><h3>Contact</h3><p>+82-2-926-2323.<br>Message the KakaoTalk channel to check stock and visiting hours in advance.</p></li>
       </ul>
+    </div>
+  </section>
+  <section class="section" id="en-photos">
+    <div class="wrap">
+      <div class="section-head"><p class="kicker">Gallery</p><h2>Store photos</h2><p class="sub">From the counter to the exam room — a look inside the store before you visit.</p></div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="images/store-counter.jpg" width="1200" height="900" loading="eager" decoding="async" alt="The black curved counter with the OLENS logo, and lenses shelved by prescription behind it.">
+          <figcaption><strong>Counter</strong><span>The curved counter where consultations and checkout happen, with lenses shelved by prescription behind it.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/store-interior.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="Inside the store: display walls on the left, the curved counter, and the exam room doorway at the back.">
+          <figcaption><strong>Inside</strong><span>Display walls on the left, the curved counter in the middle and the exam room doorway at the back.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/store-display.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="The lens display wall behind the counter, with boxes arranged by prescription.">
+          <figcaption><strong>Display wall</strong><span>The display wall behind the counter: lens boxes arranged by prescription, with products on a glass-top display table in front.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/store-exam.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="The autorefractor and screen in the exam room.">
+          <figcaption><strong>Exam room</strong><span>The autorefractor in the exam room, where prescriptions are checked before a consultation.</span></figcaption>
+        </figure>
+      </div>
     </div>
   </section>
   <section class="section" id="en-items">
